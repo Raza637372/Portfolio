@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Poppins, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background: #0e0e0e;
+    color: white;
+}
+
+header{
+    width: 100%;
+    padding: 20px 60px;
+    position: fixed;
+    top: 0;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 30px;
+    font-weight: 600;
+}
+.logo span{
+    color: #00bfff;
+}
+
+.menu{
+    list-style: none;
+    display: flex;
+}
+.menu li{
+    margin-left: 25px;
+}
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: .3s;
+}
+.menu a:hover{
+    color: #00bfff;
+}
+
+.hero{
+    margin-top: 120px;
+    padding: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-content h1{
+    font-size: 45px;
+}
+.hero-content span{
+    color: #00bfff;
+}
+.hero-content p{
+    margin: 10px 0 20px;
+    font-size: 18px;
+    opacity: .9;
+}
+.btn{
+    padding: 10px 25px;
+    border-radius: 5px;
+    background: #00bfff;
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+.btn:hover{
+    background: #0088cc;
+}
+
+.hero-img img{
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(227, 235, 7, 0.97);
+}
+
+.title{
+    text-align: center;
+    font-size: 35px;
+    margin: 50px 0 20px;
+    color: #00bfff;
+}
+
+.about, .skills, .projects, .contact{
+    padding: 20px 80px;
+}
+
+.about p{
+    text-align: center;
+    font-size: 18px;
+    opacity: .9;
+}
+
+.skill-box{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+.skill{
+    padding: 10px 25px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.project-grid{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+.project-card{
+    padding: 20px;
+    width: 280px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+.contact-box{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background: rgba(255,255,255,0.05);
+}
